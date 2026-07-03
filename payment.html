@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembayaran - MAISON MILORA</title>
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-pink-50">
+
+<div class="max-w-5xl mx-auto p-8">
+
+<h1 class="text-4xl font-bold text-center text-pink-600 mb-10">
+💳 Pembayaran
+</h1>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- METODE PEMBAYARAN -->
+
+<div class="bg-white rounded-3xl shadow-lg p-8">
+
+<h2 class="text-2xl font-bold text-pink-600 mb-6">
+Pilih Metode Pembayaran
+</h2>
+
+<div class="space-y-4">
+
+<label class="flex items-center border rounded-xl p-4 hover:bg-pink-50 cursor-pointer">
+<input type="radio" name="payment" class="mr-3" checked>
+🏦 Transfer Bank
+</label>
+
+<label class="flex items-center border rounded-xl p-4 hover:bg-pink-50 cursor-pointer">
+<input type="radio" name="payment" class="mr-3">
+📱 DANA
+</label>
+
+<label class="flex items-center border rounded-xl p-4 hover:bg-pink-50 cursor-pointer">
+<input type="radio" name="payment" class="mr-3">
+💚 GoPay
+</label>
+
+<label class="flex items-center border rounded-xl p-4 hover:bg-pink-50 cursor-pointer">
+<input type="radio" name="payment" class="mr-3">
+💜 OVO
+</label>
+
+<label class="flex items-center border rounded-xl p-4 hover:bg-pink-50 cursor-pointer">
+<input type="radio" name="payment" class="mr-3">
+📷 QRIS
+</label>
+
+</div>
+
+</div>
+
+<!-- RINGKASAN -->
+
+<div class="bg-white rounded-3xl shadow-lg p-8">
+
+<h2 class="text-2xl font-bold text-pink-600 mb-6">
+🛍 Ringkasan Pembayaran
+</h2>
+
+<div id="paymentItems"></div>
+
+<hr class="my-6">
+
+<div class="flex justify-between text-2xl font-bold">
+
+<span>Total Bayar</span>
+
+<span id="paymentTotal">
+Rp0
+</span>
+
+</div>
+
+<button
+onclick="payNow()"
+class="w-full mt-8 bg-pink-500 hover:bg-pink-600 text-white py-4 rounded-xl text-lg">
+
+Bayar Sekarang 💕
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/payment.js"></script>
+</body>
+</html>

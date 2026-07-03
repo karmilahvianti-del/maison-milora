@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - MAISON MILORA</title>
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-pink-50">
+
+<div class="max-w-6xl mx-auto p-8">
+
+<h1 class="text-4xl font-bold text-center text-pink-600 mb-10">
+🎀 Checkout MAISON MILORA
+</h1>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- FORM -->
+
+<div class="bg-white rounded-3xl shadow-lg p-8">
+
+<h2 class="text-2xl font-bold text-pink-600 mb-6">
+Data Pembeli
+</h2>
+
+<label class="font-semibold">Nama Lengkap</label>
+
+<input
+id="nama"
+type="text"
+placeholder="Masukkan nama"
+class="w-full border rounded-xl p-3 mt-2 mb-5">
+
+<label class="font-semibold">Email</label>
+
+<input
+id="email"
+type="email"
+placeholder="Masukkan email"
+class="w-full border rounded-xl p-3 mt-2 mb-5">
+
+<label class="font-semibold">Nomor HP</label>
+
+<input
+type="text"
+placeholder="08xxxxxxxxxx"
+class="w-full border rounded-xl p-3 mt-2 mb-5">
+
+<label class="font-semibold">Alamat</label>
+
+<textarea
+id="alamat"
+rows="4"
+class="w-full border rounded-xl p-3 mt-2 mb-5"
+placeholder="Masukkan alamat lengkap"></textarea>
+
+<label class="font-semibold">
+Pilih Kurir
+</label>
+
+<select class="w-full border rounded-xl p-3 mt-2">
+
+<option>J&T Express</option>
+
+<option>JNE</option>
+
+<option>SiCepat</option>
+
+<option>SPX Express</option>
+
+</select>
+
+</div>
+
+<!-- RINGKASAN -->
+
+<div class="bg-white rounded-3xl shadow-lg p-8">
+
+<h2 class="text-2xl font-bold text-pink-600 mb-6">
+
+🛍 Ringkasan Pesanan
+
+</h2>
+
+<div id="orderList"></div>
+
+<hr class="my-6">
+
+<div class="flex justify-between text-2xl font-bold">
+
+<span>Total</span>
+
+<span id="grandTotal">
+Rp0
+</span>
+
+</div>
+
+<button
+
+onclick="validateCheckout()"
+
+class="w-full mt-8 bg-pink-500 hover:bg-pink-600 text-white py-4 rounded-xl text-lg">
+
+Lanjut ke Pembayaran 💳
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

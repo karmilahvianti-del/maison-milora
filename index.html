@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>MAISON MILORA</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Google Analytics (Dummy) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+
+gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body class="bg-pink-50">
+<nav class="bg-pink-100 shadow sticky top-0">
+<div class="max-w-7xl mx-auto flex justify-between items-center p-5">
+<h1 class="text-3xl font-bold text-pink-600">🎀 MAISON MILORA</h1>
+<div class="space-x-6 font-semibold text-pink-700">
+<a href="#">Home</a>
+<a href="#collection">Collection</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<button onclick="location.href='cart.html'" class="bg-pink-500 text-white px-4 py-2 rounded-full">🛍 Cart</button>
+</div>
+</div>
+</nav>
+
+<section class="max-w-7xl mx-auto p-8">
+<div class="bg-gradient-to-r from-pink-100 to-pink-200 rounded-3xl p-10 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+
+    <p class="uppercase tracking-[4px] text-pink-500 font-semibold">
+        NEW COLLECTION 2026
+    </p>
+
+    <h2 class="text-6xl font-extrabold text-pink-700 leading-tight mt-4">
+        Where Elegance <br>
+        Meets Femininity
+    </h2>
+
+    <p class="mt-6 text-gray-600 text-lg leading-8">
+        Discover timeless fashion pieces crafted for every woman who loves elegance,
+        confidence, and the beauty of coquette style.
+    </p>
+
+    <a href="#collection"
+    class="inline-block mt-8 bg-pink-500 hover:bg-pink-600 text-white px-8 py-4 rounded-full shadow-lg transition duration-300">
+
+        Explore Collection 💕
+
+    </a>
+
+</div>
+<img
+src="images/hero.jpg"
+class="w-full h-[520px] object-cover rounded-3xl shadow-xl">
+</div>
+</section>
+
+<section id="collection" class="max-w-7xl mx-auto px-8 pb-12">
+<h2 class="text-4xl text-center font-bold text-pink-600 mb-8">🌸 Our Collection 🌸</h2>
+<!-- Search -->
+<div class="max-w-md mx-auto my-10">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Cari produk..."
+        onkeyup="searchProducts()"
+        class="w-full px-5 py-3 rounded-full border-2 border-pink-300 focus:outline-none focus:border-pink-500 shadow-md">
+</div>
+<div class="max-w-xs mx-auto mb-8">
+    <select id="categoryFilter"
+        onchange="filterProducts()"
+        class="w-full px-5 py-3 rounded-full border-2 border-pink-300 shadow-md">
+
+        <option value="all">🌸 Semua Kategori</option>
+        <option value="clothing">👗 Clothing</option>
+        <option value="accessories">👜 Accessories</option>
+        <option value="shoes">👠 Shoes</option>
+
+    </select>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+
+<div class="product bg-white rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="blouse floral"
+     data-category="clothing">
+
+    <span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">
+        Best Seller
+    </span>
+
+    <img src="images/blouse.jpg"
+    class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+
+    <h3 class="mt-4 font-bold text-lg">
+        Blouse Floral
+    </h3>
+
+    <div class="text-yellow-400">
+        ★★★★★
+    </div>
+
+    <p class="text-2xl font-bold text-pink-600">
+        Rp 189.000
+    </p>
+
+    <button onclick="addToCart(1)"
+    class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">
+
+        Tambah ke Keranjang
+
+    </button>
+
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="elegant dress"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Best Seller</span>
+<img src="images/dress.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Elegant Dress</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 359,000</p>
+<button onclick="addToCart(2)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="soft cardigan"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Best Seller</span>
+<img src="images/cardigan.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Soft Cardigan</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 249,000</p>
+<button onclick="addToCart(3)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="classic heels"
+     data-category="shoes">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">New</span>
+<img src="images/heels.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Classic Heels</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 429,000</p>
+<button onclick="addToCart(4)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="luxury bag"
+     data-category="accessories">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">New</span>
+<img src="images/bag.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Luxury Bag</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 499,000</p>
+<button onclick="addToCart(5)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="pearl earrings"
+     data-category="accessories">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">New</span>
+<img src="images/earrings.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Pearl Earrings</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 119,000</p>
+<button onclick="addToCart(6)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="maxi dress"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Sale</span>
+<img src="images/maxidress.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Maxi Dress</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 459,000</p>
+<button onclick="addToCart(7)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="short skirt"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Sale</span>
+<img src="images/skirt.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Short Skirt</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 179,000</p>
+<button onclick="addToCart(8)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="pink blazer"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Sale</span>
+<img src="images/blazer.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Pink Blazer</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 399,000</p>
+<button onclick="addToCart(9)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+<div class="product rounded-3xl shadow-lg p-5 relative hover:-translate-y-2 hover:shadow-2xl transition"
+     data-name="casual shorts"
+     data-category="clothing">
+<span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-3 py-1 rounded-full">Sale</span>
+<img src="images/shorts.jpg"
+class="w-full h-72 object-contain bg-pink-50 rounded-2xl p-3">
+<h3 class="mt-4 font-bold text-lg">Casual Shorts</h3>
+<div class="text-yellow-400">★★★★★</div>
+<p class="text-2xl font-bold text-pink-600">Rp 159,000</p>
+<button onclick="addToCart(10)" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl">Tambah ke Keranjang</button>
+</div>
+
+</div>
+</section>
+
+<section id="about" class="bg-white py-12">
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 text-center">
+<div>💖<h3 class="font-bold">Premium Quality</h3></div>
+<div>🚚<h3 class="font-bold">Fast Delivery</h3></div>
+<div>🎁<h3 class="font-bold">Gift Packaging</h3></div>
+</div>
+</section>
+
+<footer id="contact" class="bg-pink-200 text-center py-8">
+<h3 class="text-2xl font-bold text-pink-700">MAISON MILORA</h3>
+<p>Instagram : @maisonmilora
+
+TikTok : @maisonmilora
+
+WhatsApp : +62 856-2436-0334
+
+Email : maisonmilora@gmail.com</p>
+<p class="mt-3 text-sm">© 2026 MAISON MILORA</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body></html>
