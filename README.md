@@ -5,6 +5,16 @@ MAISON MILORA adalah prototype website e-commerce fashion wanita bergaya coquett
 
 ---
 
+## Demo
+
+🌐 Live Website:
+https://karmilahvianti-del.github.io/maison-milora/
+
+📂 Repository:
+https://github.com/karmilahvianti-del/maison-milora
+
+---
+
 ## Value Proposition
 
 - Fashion wanita premium
@@ -21,6 +31,18 @@ MAISON MILORA adalah prototype website e-commerce fashion wanita bergaya coquett
 - Mahasiswa
 - Karyawan
 - Pecinta fashion feminine & coquette
+
+---
+
+## Analisis Kompetitor
+
+Kompetitor yang menjadi acuan antara lain:
+
+- Zara
+- H&M
+- Berrybenka
+
+Keunggulan MAISON MILORA adalah mengusung konsep fashion feminin bergaya coquette dengan tampilan website yang sederhana, responsif, serta proses checkout yang mudah digunakan.
 
 ---
 
@@ -121,6 +143,18 @@ Metrik yang dipantau:
 
 ---
 
+## Penjelasan Teknis
+
+Website dibangun menggunakan HTML5, Tailwind CSS, dan JavaScript (Vanilla).
+
+Fitur keranjang belanja memanfaatkan LocalStorage sehingga data tetap tersimpan selama browser belum dihapus.
+
+Proses checkout menggunakan validasi form sederhana sebelum pengguna dapat melanjutkan ke halaman pembayaran.
+
+Website dirancang menggunakan responsive layout sehingga dapat diakses dengan baik melalui desktop maupun perangkat mobile.
+
+---
+
 ## Fitur Website
 
 ✅ Responsive Design
@@ -144,3 +178,27 @@ Metrik yang dipantau:
 ✅ LocalStorage
 
 ✅ Google Analytics Dummy
+
+## Struktur Folder
+
+```
+maison-milora/
+│
+├── css/
+│   └── style.css
+│
+├── images/
+│
+├── js/
+│   ├── script.js
+│   ├── cart.js
+│   ├── checkout.js
+│   └── payment.js
+│
+├── index.html
+├── cart.html
+├── checkout.html
+├── payment.html
+├── success.html
+└── README.md
+```
